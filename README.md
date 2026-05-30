@@ -1,101 +1,138 @@
-# AutomationExercise-QA
-QA Summary Report for E‑Commerce Website – Includes 26 test cases, execution results, defect severity &amp; priority breakdown.
-📑 Quality Assurance Defect Report
-🏷️ Project Information
-Project Name: UI & Functional Testing of E‑Commerce Site Summary Report
+# AutomationExercise - QA Test Case Summary Report
 
-Report Date: 10‑May‑2026
+## 1. Project Overview
 
-Delivery Date: 1‑Jun‑2026
+| Item                | Details                                        |
+| ------------------- | ---------------------------------------------- |
+| Project Name        | AutomationExercise QA Test Case Summary Report |
+| Report Headline     | Quality Assurance Defect Report                |
+| Report Version      | V1                                             |
+| Testing Type        | Functional Testing                             |
+| Environment         | Demo Test Environment                          |
+| Tested By           | Alirabbi                                       |
+| Report Date         | 10 May 2026                                    |
+| Test Start Date     | 18 May 2026                                    |
+| Test End Date       | 31 May 2026                                    |
+| Delivery Date       | 01 June 2026                                   |
+| Total Test Cases    | 26                                             |
+| Executed Test Cases | 26                                             |
+| Test Coverage       | 100%                                           |
+| Overall Status      | ✅ Passed with Minor Issues                     |
 
-Test Start Date: 18‑May‑2026
+---
 
-Test End Date: 31‑May‑2026
+## 2. Test Execution Summary
 
-Test Cycle/Version: V1
+| Status       | Count | Percentage |
+| ------------ | ----- | ---------- |
+| Passed       | 15    | 57.69%     |
+| Failed       | 11    | 42.31%     |
+| Blocked      | 0     | 0.00%      |
+| Not Executed | 0     | 0.00%      |
 
-Testing Type: Functional Testing
+### Overall Results
 
-Environment: Demo_Test
+* Total Test Cases Planned: **26**
+* Total Test Cases Executed: **26**
+* Execution Rate: **100%**
+* Test Coverage: **100%**
+* Pass Rate: **61%**
+* Fail Rate: **39%**
 
-Test Coverage %: 100%
+---
 
-Total Test Cases: 26
+## 3. Module-wise Test Summary
 
-Total Test Cases Executed: 26
+| Module                    | Total  | Passed | Failed | Blocked | Pass Rate |
+| ------------------------- | ------ | ------ | ------ | ------- | --------- |
+| Home Page & Navigation    | 5      | 4      | 1      | 0       | 80%       |
+| User Account              | 3      | 3      | 0      | 0       | 100%      |
+| Cart & Checkout           | 5      | 3      | 2      | 0       | 60%       |
+| Order & Payment           | 3      | 2      | 1      | 0       | 67%       |
+| Security & Access Control | 1      | 1      | 0      | 0       | 100%      |
+| Contact & Support         | 1      | 1      | 0      | 0       | 100%      |
+| Test Case Page            | 1      | 1      | 0      | 0       | 100%      |
+| Product Review & Rating   | 2      | 0      | 2      | 0       | 0%        |
+| Subscription & Newsletter | 1      | 0      | 1      | 0       | 0%        |
+| Product Listing & Layout  | 4      | 0      | 4      | 0       | 0%        |
+| **Total**                 | **26** | **15** | **11** | **0**   | **61%**   |
 
-Tested By: Alirabbi
+---
 
-Overall Status: ✅ Passed / ⚠️ With Minor Issues
+## 4. Defect Severity Breakdown
 
-📊 Summary by Modules
-Module Name	Total	Pass	Fail	Blocked	Pass Rate	Fail Rate	Blocked Rate	Defects Reported
-Home Page & Navigation	5	4	1	0	80%	20%	0%	0
-User Account	3	3	0	0	100%	0%	0%	0
-Cart & Checkout	5	3	2	0	60%	40%	0%	0
-Order & Payment	3	2	1	0	67%	33%	0%	0
-Security & Access Control	1	1	0	0	100%	0%	0%	0
-Contact & Support	1	1	0	0	100%	0%	0%	0
-Test Case Page	1	1	0	0	100%	0%	0%	0
-Product Review & Rating	2	0	2	0	0%	100%	0%	0
-Subscription & Newsletter	1	0	1	0	0%	100%	0%	0
-Product Listing & Layout	4	0	4	0	0%	100%	0%	0
-Total	26	15	11	0	61%	39%	0%	0
+| Severity | Number of Defects |
+| -------- | ----------------- |
+| Critical | 0                 |
+| High     | 15                |
+| Medium   | 9                 |
+| Low      | 2                 |
+| Total    | 26                |
 
+### Observation
 
-🧾 Defect Severity Breakdown
-Severity	Count	Percentage
-Critical	0	0%
-High	15	57.7%
-Medium	9	34.6%
-Low	2	7.7%
-Total	26	100%
+* No Critical severity defects were identified.
+* Most defects were categorized as High and Medium severity.
+* The reported defects mainly affect user experience and application functionality.
 
+---
 
-🧾 Defect Priority Breakdown
-Priority	Count	Percentage
-Urgent	0	0%
-High	18	69.2%
-Medium	8	30.8%
-Low	0	0%
-Total	26	100%
+## 5. Defect Priority Breakdown
 
+| Priority | Number of Defects |
+| -------- | ----------------- |
+| Urgent   | 0                 |
+| High     | 18                |
+| Medium   | 8                 |
+| Low      | 0                 |
+| Total    | 26                |
 
-📊 Test Execution Summary
-Status	Count	Percentage
-Passed	15	57.7%
-Failed	11	42.3%
-Blocked	0	0%
-Not Executed	0	0%
+### Observation
 
+* Most defects require High priority attention.
+* No Urgent priority defects were identified.
+* Medium priority defects should be scheduled for upcoming fixes.
 
-📈 Overall Test Coverage
-Total Test Cases Planned: 26
+---
 
-Test Cases Executed: 26
+## 6. Key Findings
 
-Execution Rate: 100%
+### Successful Areas
 
-Coverage: 100%
+* User Account functionality performed successfully.
+* Security and Access Control tests passed successfully.
+* Contact & Support module showed expected behavior.
+* Test Case Page functionality worked as intended.
 
-🔍 Key Observations & Recommendations
-Pass Rate: 61% → Generally successful cycle.
+### Areas Requiring Improvement
 
-Critical Defects: None found.
+* Product Listing & Layout module experienced multiple failures.
+* Product Review & Rating functionality requires investigation.
+* Subscription & Newsletter feature failed validation tests.
+* Cart & Checkout and Order & Payment modules require defect fixes and retesting.
 
-Failed Test Cases: 11, need further investigation.
+---
 
-Defect Severity: Mostly High & Medium.
+## 7. Recommendations
 
-Defect Priority: Majority High.
+1. Investigate and resolve all failed test cases.
+2. Prioritize High Severity and High Priority defects.
+3. Perform regression testing after defect resolution.
+4. Retest affected modules to ensure stability.
+5. Maintain updated test case versions and release documentation.
+6. Improve Product Listing, Review, and Subscription modules before production deployment.
 
-Coverage: Full 100% achieved.
+---
 
-✅ Conclusion
-“The testing cycle for all modules has been successfully executed with an overall pass rate of 61%. While most tests passed, a few issues were found in specific modules. The identified defects should be prioritised based on their severity and impact on the application.”
+## 8. Conclusion
 
-🚀 Next Steps
-Investigate and resolve failed test cases.
+The Functional Testing cycle for the AutomationExercise application was completed successfully with 100% test execution coverage.
+
+Out of 26 executed test cases, 15 passed and 11 failed, resulting in an overall pass rate of 61%. No critical defects were identified during testing; however, several High and Medium severity defects were discovered across multiple modules.
+
+The application demonstrates stable performance in core areas such as User Account Management, Security, and Support features. However, improvements are required in Product Listing, Product Reviews, Subscription, Checkout, and Payment-related functionalities.
+
+It is recommended that the identified defects be resolved and a complete retest be conducted before the next release cycle to achieve higher product quality and stability.
 
 🛠️ Skills & Tools Applied
 Manual Functional Testing
@@ -123,6 +160,5 @@ Facebook
 linkedin (https://www.linkedin.com/posts/md-akher-ali-rabbi-100803260_im-happy-to-share-this-product-storeof-activity-7421277540146786304-oXfd?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEAw9NAB6zSXHiKbWg3y4hlsqbz5hvs02qM)
 -----
 
-Maintain version/release notes.
 
 Fix defects based on severity & priority before next cycle.
